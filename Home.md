@@ -1,20 +1,71 @@
 [egy petroleum engineer](http://www.egypetroleum.com/)
 `<div dir="rtl" style="text-align: right;" trbidi="on">
-<span style="background-color: white; color: #ffa221; font-family: , &quot;tahoma&quot;; font-size: 17px; font-style: italic; line-height: 22.1px; text-align: -webkit-center;">&lt;a href="http://www.egypetroleum.com/</span><span style="background-color: white; color: #ffa221; font-family: , &quot;tahoma&quot;; font-size: 17px; font-style: italic; line-height: 22.1px; text-align: -webkit-center;">"&gt;egy petroleum engineer&lt;/a&gt;</span><br />
-<div style="text-align: right;">
-<span style="background-color: white; color: #ffa221; font-family: , &quot;tahoma&quot;; font-size: 17px; font-style: italic; line-height: 22.1px; text-align: -webkit-center;">&lt;a href="</span><span style="background-color: white; color: #ffa221; text-align: -webkit-center;"><span style="font-size: 17px; line-height: 22.1px;"><i>http://www.egypetroleum.com/"&gt;</i></span></span><span style="color: #ffa221; font-family: , &quot;tahoma&quot;;"><span style="font-size: 17px; line-height: 22.1px;"><i>Drilling</i></span></span><span style="background-color: white; color: #ffa221; font-family: , &quot;tahoma&quot;; font-size: 17px; font-style: italic; line-height: 22.1px; text-align: -webkit-center;">&lt;/a&gt;</span></div>
-<div style="text-align: right;">
-<span style="background-color: white; text-align: -webkit-center;"><span style="color: #ffa221; font-family: , &quot;tahoma&quot;;"><span style="font-size: 17px; line-height: 22.1px;"><i>&lt;a href="</i></span></span></span><i style="background-color: white; text-align: -webkit-center;"><span style="color: #ffa221;"><span style="font-size: 17px; line-height: 22.1px;">http://www.egypetroleum.com/"&gt;Production&lt;/a&gt;</span></span></i></div>
-<div style="text-align: right;">
-<span style="background-color: white; color: #ffa221; font-family: , &quot;tahoma&quot;; font-size: 17px; font-style: italic; line-height: 22.1px; text-align: -webkit-center;">&lt;a href="</span><span style="background-color: white; color: #ffa221; text-align: -webkit-center;"><span style="font-size: 17px; line-height: 22.1px;"><i>http://www.egypetroleum.com/"&gt;</i></span></span><span style="color: #ffa221; font-family: , &quot;tahoma&quot;;"><span style="font-size: 17px; line-height: 22.1px;"><i>Reservoir</i></span></span><span style="background-color: white; color: #ffa221; font-family: , &quot;tahoma&quot;; font-size: 17px; font-style: italic; line-height: 22.1px; text-align: -webkit-center;">&lt;/a&gt;</span></div>
-<div style="text-align: right;">
-<span style="background-color: white; color: #ffa221; font-family: , &quot;tahoma&quot;; font-size: 17px; font-style: italic; line-height: 22.1px; text-align: -webkit-center;">&lt;a href="</span><span style="background-color: white; color: #ffa221; text-align: -webkit-center;"><span style="font-size: 17px; line-height: 22.1px;"><i>http://www.egypetroleum.com/"&gt;</i></span></span><span style="color: #ffa221; font-family: , &quot;tahoma&quot;;"><span style="font-size: 17px; line-height: 22.1px;"><i>Refining</i></span></span><span style="background-color: white; color: #ffa221; font-family: , &quot;tahoma&quot;; font-size: 17px; font-style: italic; line-height: 22.1px; text-align: -webkit-center;">&lt;/a&gt;</span></div>
-<div style="text-align: right;">
-<span style="background-color: white; color: #ffa221; font-family: , &quot;tahoma&quot;; font-size: 17px; font-style: italic; line-height: 22.1px; text-align: -webkit-center;">&lt;a href="</span><span style="background-color: white; color: #ffa221; text-align: -webkit-center;"><span style="font-size: 17px; line-height: 22.1px;"><i>http://www.egypetroleum.com/"&gt;</i></span></span><span style="color: #ffa221; font-family: , &quot;tahoma&quot;;"><span style="font-size: 17px; line-height: 22.1px;"><i>Well logging</i></span></span><span style="background-color: white; color: #ffa221; font-family: , &quot;tahoma&quot;; font-size: 17px; font-style: italic; line-height: 22.1px; text-align: -webkit-center;">&lt;/a&gt;</span></div>
-<div style="text-align: right;">
-<span style="background-color: white; color: #ffa221; font-family: , &quot;tahoma&quot;; font-size: 17px; font-style: italic; line-height: 22.1px; text-align: -webkit-center;"><span style="color: #ffa221; line-height: 22.1px;">&lt;a href="</span><span style="color: #ffa221; font-size: small; font-style: normal; line-height: normal;"><span style="font-size: 17px; line-height: 22.1px;"><i>http://www.egypetroleum.com/"&gt;</i></span></span><span style="color: #ffa221; font-size: small; font-style: normal; line-height: normal; text-align: right;"><span style="font-size: 17px; line-height: 22.1px;"><i>pipeline</i></span></span><span style="color: #ffa221; line-height: 22.1px;">&lt;/a&gt;</span></span><br />
-<span style="background-color: white; color: #ffa221; font-family: , &quot;tahoma&quot;; font-size: 17px; font-style: italic; line-height: 22.1px; text-align: -webkit-center;"><span style="color: #ffa221; line-height: 22.1px;"><span style="color: #ffa221; line-height: 22.1px;">&lt;a href="</span><span style="color: #ffa221; font-size: small; font-style: normal; line-height: normal;"><span style="font-size: 17px; line-height: 22.1px;"><i>http://www.egypetroleum.com/"&gt;</i></span></span></span></span><a href="http://www.egypetroleum.com/" style="text-align: center;" target="_blank">petroleum trap</a><span style="background-color: white; color: #ffa221; font-size: 17px; font-style: italic; line-height: 22.1px; text-align: -webkit-center;">&lt;/a&gt;</span><br />
-<span style="background-color: white; color: #ffa221; font-family: , &quot;tahoma&quot;; font-size: 17px; font-style: italic; line-height: 22.1px; text-align: -webkit-center;"><span style="color: #ffa221; line-height: 22.1px;"><span style="color: #ffa221; line-height: 22.1px;"><span style="color: #ffa221; line-height: 22.1px;">&lt;a href="</span><span style="color: #ffa221; font-size: small; font-style: normal; line-height: normal;"><span style="font-size: 17px; line-height: 22.1px;"><i>http://www.egypetroleum.com/"&gt;</i></span></span><span style="color: #ffa221; line-height: 22.1px;"><a href="http://www.egypetroleum.com/" style="font-size: medium; font-style: normal; line-height: normal;" target="_blank">keyseating</a>&lt;/a&gt;</span></span></span></span><br />
-<span style="background-color: white; color: #ffa221; font-family: , &quot;tahoma&quot;; font-size: 17px; font-style: italic; line-height: 22.1px; text-align: -webkit-center;">&lt;a href="</span><span style="background-color: white; color: #ffa221; text-align: -webkit-center;"><span style="font-size: 17px; line-height: 22.1px;"><i>http://www.egypetroleum.com/"&gt;</i></span></span><a href="http://www.egypetroleum.com/" style="text-align: center;" target="_blank">neutron logging</a><span style="background-color: white; color: #ffa221; font-size: 17px; font-style: italic; line-height: 22.1px; text-align: -webkit-center;">&lt;/a&gt;</span></div>
+<div style="text-align: center;">
+<a href="http://www.egypetroleum.com/" target="_blank"><b><br /></b></a></div>
+<div style="text-align: center;">
+<a href="http://www.egypetroleum.com/" target="_blank"><b>petroleum Engineer</b></a></div>
+<div style="text-align: center;">
+<a href="http://www.egypetroleum.com/" target="_blank"><b><br /></b></a></div>
+<div style="text-align: center;">
+<a href="http://www.egypetroleum.com/" target="_blank"><b> Drilling</b></a></div>
+<div style="text-align: center;">
+<a href="http://www.egypetroleum.com/" target="_blank"><b><br /></b></a></div>
+<div style="text-align: center;">
+<a href="http://www.egypetroleum.com/" target="_blank"><b> Production</b></a></div>
+<div style="text-align: center;">
+<a href="http://www.egypetroleum.com/" target="_blank"><b><br /></b></a></div>
+<div style="text-align: center;">
+<a href="http://www.egypetroleum.com/" target="_blank"><b>Reservoir</b></a></div>
+<div style="text-align: center;">
+<a href="http://www.egypetroleum.com/" target="_blank"><b><br /></b></a></div>
+<div style="text-align: center;">
+<a href="http://www.egypetroleum.com/" target="_blank"><b>Refining</b></a></div>
+<div style="text-align: center;">
+<a href="http://www.egypetroleum.com/" target="_blank"><b><br /></b></a></div>
+<div style="text-align: center;">
+<a href="http://www.egypetroleum.com/" target="_blank"><b>Well logging</b></a></div>
+<div style="text-align: center;">
+<b><br /></b></div>
+<div style="text-align: center;">
+<a href="http://www.egypetroleum.com/" target="_blank"><b>pipeline</b></a><br />
+<b><br /></b></div>
+<div style="text-align: center;">
+<a href="http://www.egypetroleum.com/" target="_blank"><b>logging</b></a><br />
+<b><br /></b>
+<b><br /></b>
+<a href="http://www.egypetroleum.com/" target="_blank"><b>Crude oil</b></a><br />
+<b><br /></b>
+<a href="http://www.egypetroleum.com/" target="_blank"><b>.Geology</b></a><br />
+<b><br /></b>
+<a href="http://www.egypetroleum.com/" target="_blank"><b>Pump</b></a><br />
+<b><br /></b>
+<b><a href="http://www.egypetroleum.com/" target="_blank">.Drilling Platform</a></b><br />
+<br />
+<b><a href="http://www.egypetroleum.com/" target="_blank">rig</a></b><br />
+<br />
+<br />
+<a href="http://www.egypetroleum.com/" target="_blank"><b>بترول</b></a><br />
+<a href="http://www.egypetroleum.com/" target="_blank"><b>بترولى</b></a><br />
+<a href="http://www.egypetroleum.com/" target="_blank"><b>الحفر</b></a><br />
+<a href="http://www.egypetroleum.com/" target="_blank"><b>الخزانات</b></a><br />
+<a href="http://www.egypetroleum.com/" target="_blank"><b>الانتاج</b></a><br />
+<a href="http://www.egypetroleum.com/" target="_blank"><b>تكرير</b></a><br />
+<br />
+<b><br /></b>
+<a href="http://www.egypetroleum.com/" target="_blank"><b>مهندس البترول</b></a><br />
+<b><br /></b>
+<a href="http://www.egypetroleum.com/" target="_blank"><b>وظائف بترول</b></a><br />
+<b><br /></b>
+<a href="http://www.egypetroleum.com/" target="_blank"><b>جولوجيا</b></a><br />
+<b><br /></b>
+<a href="http://www.egypetroleum.com/" target="_blank"><b>خطوط انابيبب</b></a><br />
+<b><br /></b>
+<a href="http://www.egypetroleum.com/" target="_blank"><b>petroleum trap</b></a><br />
+<b><br /></b>
+<a href="http://www.egypetroleum.com/" target="_blank"><b>neutron logging</b></a><br />
+<b><br /></b>
+<a href="http://www.egypetroleum.com/" target="_blank"><b>keyseating</b></a></div>
+<div style="text-align: center;">
+<br /></div>
 </div>
 `
